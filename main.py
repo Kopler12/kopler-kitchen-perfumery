@@ -16,6 +16,9 @@ so a first-timer cannot overdo it, and the steps run base-to-top with a
 
 import os
 
+# Reviser note: I kept the patchouli deliberately faint so the praline
+# sweetness reads first on skin and the earthiness only shows up late.
+
 ENTRY = """Sweet Life, Kitchen-Made (inspired by La Vie Est Belle, not its formula) — 30.0g
 Fragrance oils — Top: blackcurrant 0.6g, pear 0.6g. Heart: iris 0.8g, jasmine 0.8g, orange blossom 0.6g. Base: praline 0.9g, vanilla 0.8g, patchouli 0.4g, tonka bean 0.5g (6.0g oils). Perfumer's alcohol 24.0g. Bright fruit over powdery flowers, drying sweet and warm.
 1. Set a clean, dry spray bottle on a 0.1g scale and tare it. Weigh in base, then heart, then top oils, taring after each.

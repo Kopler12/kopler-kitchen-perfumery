@@ -15,7 +15,7 @@ One short DIY perfume recipe built from La Vie Est Belle's public notes — writ
 > 3. Label and date it. Macerate 14 days in a cool, dark cupboard, shaking gently daily; rest 2 days before first spray.
 > Patch test first: spray a little on your inner elbow, wait 24 hours, and do not wear it if skin reddens or itches.
 
-An original inspired-by blend from the public notes only: a bright blackcurrant-pear opening over powdery iris, jasmine and orange blossom, drying to the sweet praline-vanilla-tonka warmth with just a whisper of patchouli. Every amount is weighable on a 0.1 g kitchen scale and the batch adds up cleanly — 6.0 g of fragrance oils (20%) in 24.0 g of perfumer's alcohol, 30.0 g in all.
+An original inspired-by blend from the public notes only: a bright blackcurrant-pear opening over powdery iris, jasmine and orange blossom, drying to the sweet praline-vanilla-tonka warmth with just a whisper of patchouli. Every amount is weighable on a 0.1 g kitchen scale and the batch adds up cleanly — 6.0 g of fragrance oils (20%) in 24.0 g of perfumer's alcohol, 30.0 g in all. Weighing the base in first lets the heaviest notes settle at the bottom of the bottle while the brighter fruit oils, added last, stay fresh on top.
 
 ## How it works
 
